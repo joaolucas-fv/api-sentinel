@@ -14,3 +14,26 @@ def read_root():
     return {
         "message": "API Sentinel está funcionando!"
     }
+
+
+# Lista de pedidos fictícios
+pedidos = [
+    {
+        "id": 1,
+        "usuario_id": 1,
+        "produto": "Teclado",
+        "status": "Enviado"
+    },
+    {
+        "id": 2,
+        "usuario_id": 2,
+        "produto": "Mouse",
+        "status": "Em preparação"
+    }
+]
+
+
+# Rota para consultar todos os pedidos
+@app.get("/pedidos")
+def listar_pedidos():
+    return pedidos
